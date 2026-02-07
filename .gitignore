@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+venv/
+ENV/
+
+# Red Team Specific - DO NOT UPLOAD KNOWLEDGE BASE
+knowledge_base/
+data_input/
+knowledge_base.index
+knowledge_base_meta.json
+
+# Logs
+*.log
+exploit.log
+*.txt
+
+# VS Code
+.vscode/
