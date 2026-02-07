@@ -106,4 +106,4 @@ Contributions are welcome! Please focus on:
 
 ---
 
-*Built with ❤️ & ☕ by [Your Name]*
+*Built with ❤️ & ☕ by Lazari*
